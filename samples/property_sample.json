@@ -1,0 +1,12 @@
+{
+  "listing_id": "sample123",
+  "title": "Luxury Villa",
+  "property_type": "Villa",
+  "location": {
+    "city": "Addis Ababa",
+    "area": "Ayat"
+  },
+  "price": 350000,
+  "features": ["Garden", "Parking", "Security"],
+  "language": ["en", "am"]
+}
